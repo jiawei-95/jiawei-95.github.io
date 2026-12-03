@@ -17,9 +17,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I'm a third-year PhD student supervised by Scientia Associate Professor [Yulei Sui](https://yuleisui.github.io) at School of Computer Science and Engineering, University of New South Wales.
+I hold a PhD in Computer Science and Engineering from UNSW Sydney.
 
-My research interests include static analysis and formal verification, particularly focusing on the verification of deep neural networks (DNNs).
+My interests lie in Artificial Intelligence and Software Engineering, particularly Generative AI, Agentic AI, and reliable AI systems. My doctoral research focused on static program analysis and formal verification of deep neural networks (DNNs).
 
 <!--I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
 -->
@@ -59,7 +59,7 @@ My research interests include static analysis and formal verification, particula
 -->
 
 # 📖 Educations
-- *2023.05 - now*, Doctor of Philosophy, Computer Science and Engineering, UNSW Sydney. 
+- *2023.05 - 2026.09*, Doctor of Philosophy, Computer Science and Engineering, UNSW Sydney. 
 
 <!--
  💬 Invited Talks
